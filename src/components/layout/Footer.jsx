@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Music2 } from 'lucide-react';
 
 const groups = [
   {
@@ -36,6 +35,7 @@ const groups = [
 const socialLinks = [
   { label: 'Instagram', href: 'https://www.instagram.com/abdullahparfum.01/', Icon: InstagramIcon },
   { label: 'Facebook', href: 'https://www.facebook.com/abdullah.shakeel.1042', Icon: FacebookIcon },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@abdullah.parfum.1', Icon: TikTokIcon },
 ];
 
 function InstagramIcon({ size = 17, className }) {
@@ -44,6 +44,10 @@ function InstagramIcon({ size = 17, className }) {
 
 function FacebookIcon({ size = 17, className }) {
   return <svg className={className} width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.35 21v-8.22h2.77l.42-3.21h-3.19V7.52c0-.93.26-1.56 1.6-1.56h1.71V3.09c-.3-.04-1.35-.13-2.57-.13-2.55 0-4.3 1.56-4.3 4.43v2.18H6.9v3.21h2.89V21h3.56Z" /></svg>;
+}
+
+function TikTokIcon({ size = 17, className }) {
+  return <svg className={className} width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.88 2.89 2.89 0 0 1-2.89-2.88 2.89 2.89 0 0 1 2.89-2.89c.3 0 .59.05.86.13V9.4a6.27 6.27 0 0 0-.86-.06A6.34 6.34 0 0 0 3.15 15.68 6.34 6.34 0 0 0 9.49 22a6.34 6.34 0 0 0 6.33-6.32V8.73a8.2 8.2 0 0 0 4.8 1.55V6.83a4.82 4.82 0 0 1-1.03-.14Z" /></svg>;
 }
 
 const footerLinkClass = 'block w-fit text-sm leading-6 text-white/60 transition-[color,transform] duration-200 hover:translate-x-0.5 hover:text-[#e5c987] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5b56f] motion-reduce:transition-none';
@@ -78,7 +82,6 @@ export default function Footer() {
           <h2 className="mb-4 text-sm font-semibold tracking-wide text-white sm:mb-5">Follow Us</h2>
           <ul className="space-y-2.5">
             {socialLinks.map(({ label, href }) => <li key={label}><a className={footerLinkClass} href={href} target="_blank" rel="noopener noreferrer">{label}</a></li>)}
-            <li className="flex items-center gap-2 text-sm leading-6 text-white/45"><Music2 size={14} aria-hidden="true" /> TikTok <span className="text-[9px] uppercase tracking-[0.08em] text-white/30">Soon</span></li>
           </ul>
         </section>
       </div>

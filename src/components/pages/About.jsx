@@ -1,5 +1,8 @@
 ﻿import Link from 'next/link'
 
+import Image from 'next/image'
+import fragrancePortrait from '../../assets/Images/AB-1.jpg'
+
 export default function About() {
  return <>
 
@@ -36,7 +39,14 @@ export default function About() {
       </div>
 
       <div className="about-image">
-        <img src="/img/Our Story.png" alt="Team Image" data-parallax />
+        <Image
+          src={fragrancePortrait}
+          className="about-story-image"
+          alt="A woman holding a perfume bottle"
+          data-parallax
+          sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 40vw"
+          quality={80}
+        />
       </div>
 
     </div>

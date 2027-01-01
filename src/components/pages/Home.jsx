@@ -1,7 +1,12 @@
 ﻿import Link from 'next/link'
 
 import Image from 'next/image'
+import { Check } from 'lucide-react'
 import { HeroActions, HeroSocialLinks } from '../home/HeroInteractions.jsx'
+import fragranceRitual from '../../assets/Images/AB-2.jpg'
+import auraProduct from '../../assets/Images/Aura.webp'
+import tuscanLeatherProduct from '../../assets/Images/Tuscan Leather.webp'
+import alMarsoosProduct from '../../assets/Images/Al-Marsoos.webp'
 
 export default function Home() {
  return <>
@@ -62,94 +67,35 @@ export default function Home() {
 
   {/* Main Content */}
   <main>
-    {/* Popular Product Section (New) */}
-    <section className="popular-product-section py-5" data-reveal>
-      <div className="container py-5">
-        <div className="row">
-          {/* Section Title Side */}
-          <div className="col-lg-3 mb-4 mb-lg-0">
-            <div className="section-title">
-              <h2>Our Popular <br /> <span>product</span></h2>
-              <p>Discover our best-selling fragrances loved by all.</p>
-            </div>
-          </div>
-
-          {/* Products Grid Side */}
-          <div className="col-lg-9">
-            <div className="row g-4" data-reveal-stagger>
-              {/* Product 1: Aura */}
-              <div className="col-md-4 col-sm-6" data-reveal-item>
-                <div className="pop-product-card h-100">
-                  <span className="badge-bestseller">Best Sellas</span>
-                  <div className="pop-product-img-wrapper">
-                    <img src="/img/Aurabox.jpeg" alt="Aura Perfume" />
-                    <Link href="/products/aura" className="btn-cart-icon" >
-                      <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
-                        <path
-                          d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z" />
-                      </svg>
-                    </Link>
-                  </div>
-                  <div className="pop-product-info">
-                    <h3 className="pop-product-title">Aura</h3>
-                    <div className="pop-product-reviews">
-                      <span>Reviews</span>
-                      <div className="stars">â˜…â˜…â˜…â˜…â˜†</div>
-                    </div>
-                    <div className="pop-product-price">Rs: 2,700</div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Product 2: Al-Marsoos */}
-              <div className="col-md-4 col-sm-6" data-reveal-item>
-                <div className="pop-product-card h-100">
-                  <span className="badge-bestseller">Best Sellas</span>
-                  <div className="pop-product-img-wrapper">
-                    <img src="/img/Al-marsoosbox.jpeg" alt="Al-Marsoos Perfume" />
-                    <Link href="/products/al-marsoos" className="btn-cart-icon" >
-                      <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
-                        <path
-                          d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z" />
-                      </svg>
-                    </Link>
-                  </div>
-                  <div className="pop-product-info">
-                    <h3 className="pop-product-title">AL-MARSOOS</h3>
-                    <div className="pop-product-reviews">
-                      <span>Reviews</span>
-                      <div className="stars">â˜…â˜…â˜…â˜…â˜…</div>
-                    </div>
-                    <div className="pop-product-price">Rs: 2,999</div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Product 3: Tuscan Leather */}
-              <div className="col-md-4 col-sm-6" data-reveal-item>
-                <div className="pop-product-card h-100">
-                  <span className="badge-bestseller">Best Sellas</span>
-                  <div className="pop-product-img-wrapper">
-                    <img src="/img/Tuscan-Leatherbox.jpeg" alt="Tuscan Leather Perfume" />
-                    <Link href="/products/tuscan-leather" className="btn-cart-icon" >
-                      <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
-                        <path
-                          d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z" />
-                      </svg>
-                    </Link>
-                  </div>
-                  <div className="pop-product-info">
-                    <h3 className="pop-product-title">TUSCAN LEATHER 2.0</h3>
-                    <div className="pop-product-reviews">
-                      <span>Reviews</span>
-                      <div className="stars">â˜…â˜…â˜…â˜…â˜†</div>
-                    </div>
-                    <div className="pop-product-price">Rs: 2,700</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+    {/* Perfume Collection */}
+    <section className="perfume-category-section" data-reveal aria-labelledby="perfume-category-title">
+      <div className="container">
+        <h2 className="perfume-category-heading" id="perfume-category-title">Shop by Category</h2>
+        <div className="perfume-category-grid" data-reveal-stagger>
+          {[
+            { name: 'Aura', href: '/products/aura', image: auraProduct },
+            { name: 'Tuscan Leather', href: '/products/tuscan-leather', image: tuscanLeatherProduct },
+            { name: 'Al-Marsoos', href: '/products/al-marsoos', image: alMarsoosProduct },
+          ].map((perfume) => (
+            <Link
+              className="perfume-category-link"
+              href={perfume.href}
+              key={perfume.href}
+              aria-label={`Explore ${perfume.name}`}
+              data-reveal-item
+            >
+              <span className="perfume-category-image">
+                <Image
+                  src={perfume.image}
+                  alt={`${perfume.name} perfume`}
+                  fill
+                  sizes="(max-width: 480px) 27vw, 148px"
+                  className="perfume-category-product"
+                />
+              </span>
+              <span className="perfume-category-name">{perfume.name}</span>
+            </Link>
+          ))}
         </div>
       </div>
     </section>
@@ -162,8 +108,14 @@ export default function Home() {
           {/* Left Side: Image */}
           <div className="col-lg-6">
             <div className="about-image-container text-center">
-              {/* Using a placeholder box image from the img folder */}
-              <img src="/img/Rectangle 100.png" className="img-fluid" alt="Perfume Box Presentation" data-parallax />
+              <Image
+                src={fragranceRitual}
+                className="img-fluid"
+                alt="A person applying fragrance as part of a daily ritual"
+                data-parallax
+                sizes="(max-width: 991px) 100vw, 50vw"
+                quality={80}
+              />
             </div>
           </div>
 
@@ -185,9 +137,9 @@ export default function Home() {
 
               {/* Features List */}
               <ul className="about-features-list">
-                <li>Organic Ingredients</li>
-                <li>Online Shopping</li>
-                <li>Perfume</li>
+                <li><Check className="about-feature-check" aria-hidden="true" /><span>Organic Ingredients</span></li>
+                <li><Check className="about-feature-check" aria-hidden="true" /><span>Online Shopping</span></li>
+                <li><Check className="about-feature-check" aria-hidden="true" /><span>Perfume</span></li>
               </ul>
 
               {/* Button */}
