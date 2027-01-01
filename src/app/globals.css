@@ -8,6 +8,11 @@ html {
   scroll-behavior: auto;
 }
 
+body:has(.admin-shell) > header,
+body:has(.admin-shell) > footer {
+  display: none !important;
+}
+
 /* Cinematic homepage fragrance carousel */
 #heroCarousel {
   position: relative;

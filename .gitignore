@@ -12,6 +12,7 @@ node_modules
 out
 dist
 dist-ssr
+.seed-build
 *.local
 
 # Editor directories and files
